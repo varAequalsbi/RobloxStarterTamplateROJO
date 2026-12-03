@@ -1,0 +1,15 @@
+# Project place file
+/Roblox-Starter-Blueprint.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Reconstructible outputs; source assets and preservation snapshots stay tracked.
+/build/*
+!/build/.gitkeep
+*.rbxl.lock
+*.rbxlx.lock
+__pycache__/

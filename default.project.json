@@ -1,0 +1,56 @@
+{
+  "name": "Roblox-Starter-Blueprint",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "Brightness": 2.0,
+        "ClockTime": 14.0,
+        "GlobalShadows": true
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "SoundService": {
+      "$className": "SoundService",
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Demo": {
+        "$path": "assets/maps/Demo.rbxmx"
+      },
+      "$properties": {
+        "Gravity": 196.2
+      }
+    }
+  },
+  "servePort": 34872
+}
